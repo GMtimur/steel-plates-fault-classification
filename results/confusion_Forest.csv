@@ -1,0 +1,8 @@
+actual,Pastry,Z_Scratch,K_Scatch,Stains,Dirtiness,Bumps,Other_Faults
+Pastry,28,0,0,0,0,3,1
+Z_Scratch,0,33,0,0,0,1,4
+K_Scatch,1,1,74,0,0,0,2
+Stains,0,0,0,14,0,1,0
+Dirtiness,0,0,0,0,10,0,1
+Bumps,5,0,0,1,0,66,9
+Other_Faults,14,3,2,1,2,26,86
