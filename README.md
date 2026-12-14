@@ -168,10 +168,3 @@ jupyter nbconvert --to notebook --execute --inplace --ExecutePreprocessor.timeou
 ```
 
 Обучение и выполнение блокнота обновляют модель и результаты. Повторный запуск использует то же разбиение.
-
-## 15. Источники и внешние инструменты
-
-* [Задание преподавателя](https://github.com/IImbryk/ml_2026/blob/main/Индивидуальный_проект.md) и [первичные данные UCI](https://doi.org/10.24432/C5J88N).
-* [Документация scikit-learn по лесу](https://scikit-learn.org/stable/modules/generated/sklearn.ensemble.RandomForestClassifier.html), [групповой стратификации](https://scikit-learn.org/stable/modules/generated/sklearn.model_selection.StratifiedGroupKFold.html) и [метрикам](https://scikit-learn.org/stable/modules/model_evaluation.html).
-* [Пример студенческого проекта](https://github.com/Alexandra445/Bearing_Diagnostics) использован как ориентир по структуре отчёта. Его код, текст, данные и результаты не переносились.
-* OpenAI Codex подготовил программную реализацию, провёл вычисления и проверки, составил анализ, документацию и материалы защиты. Все численные выводы основаны на запусках Python с оригинальными данными. Для слайдов использованы Artifact Tool и LibreOffice.
